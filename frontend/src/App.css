@@ -1,0 +1,462 @@
+
+/* =========================================
+   STREET SHIELD - DISEÑO GENERAL
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #080c09;
+  color: #ffffff;
+}
+
+.pagina {
+  width: 100%;
+  min-height: 100vh;
+  background: #080c09;
+}
+
+/* =========================================
+   ENCABEZADO
+========================================= */
+
+.encabezado {
+  width: 100%;
+  min-height: 85px;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #101712;
+  border-bottom: 2px solid #65c477;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #65c477;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #65c477;
+}
+
+/* =========================================
+   PORTADA PRINCIPAL
+========================================= */
+
+.portada {
+  width: 100%;
+  min-height: 570px;
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  background: linear-gradient(
+    120deg,
+    #080c09 0%,
+    #102318 55%,
+    #193d25 100%
+  );
+}
+
+.contenido {
+  max-width: 600px;
+  flex: 1;
+}
+
+.etiqueta {
+  color: #65c477;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+
+.portada h1 {
+  color: #ffffff;
+  font-size: clamp(42px, 6vw, 75px);
+  line-height: 1.05;
+  font-weight: 900;
+}
+
+.portada h1 span {
+  color: #65c477;
+}
+
+.descripcion {
+  color: #d0d8d1;
+  line-height: 1.8;
+  margin: 25px 0;
+  max-width: 450px;
+}
+
+.boton-principal {
+  display: inline-block;
+  padding: 16px 25px;
+  background: #65c477;
+  color: #08100a;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.boton-principal:hover {
+  background: #ffffff;
+}
+
+/* =========================================
+   IMAGEN DE PORTADA
+========================================= */
+
+.imagen-portada {
+  flex: 1;
+  max-width: 550px;
+  height: 420px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.imagen-portada img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  display: block;
+}
+
+.imagen-portada p {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  color: #65c477;
+  letter-spacing: 3px;
+  font-weight: bold;
+  text-align: center;
+  text-shadow: 0 2px 8px #000000;
+}
+
+/* =========================================
+   PRODUCTOS DESTACADOS
+========================================= */
+
+.productos {
+  width: 100%;
+  padding: 90px 2%;
+  text-align: center;
+  min-height: 450px;
+  background: #080c09;
+}
+
+.productos h2 {
+  font-size: 38px;
+  margin: 15px 0 50px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+/* TARJETAS: OCUPAN TODO EL ANCHO */
+
+.tarjetas {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 15px;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  align-items: stretch;
+}
+
+/* TARJETA INDIVIDUAL */
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0;
+  min-height: 480px;
+  padding: 25px 20px;
+  background: linear-gradient(145deg, #142219, #0c120e);
+  border: 1px solid #294c31;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 240px;
+  max-height: 240px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.tarjeta:hover {
+  transform: translateY(-10px);
+  border-color: #65c477;
+  box-shadow: 0 10px 30px #65c47722;
+}
+
+.tarjeta h3 {
+  margin-bottom: 15px;
+  color: #65c477;
+  font-size: 23px;
+}
+
+.tarjeta p {
+  color: #b9c2ba;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.boton-tarjeta {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 12px 20px;
+  border: 1px solid #65c477;
+  color: #65c477;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.boton-tarjeta:hover {
+  background: #65c477;
+  color: #080c09;
+}
+
+/* =========================================
+   PIE DE PÁGINA
+========================================= */
+
+footer {
+  background: #101712;
+  border-top: 1px solid #26392b;
+  text-align: center;
+  padding: 30px;
+  color: #9da99f;
+  font-size: 13px;
+}
+
+/* =========================================
+   DISEÑO RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .encabezado {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .portada {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 6%;
+  }
+
+  .contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .portada h1 {
+    font-size: clamp(38px, 10vw, 55px);
+  }
+
+  .imagen-portada {
+    width: 100%;
+    max-width: 450px;
+    height: 300px;
+    flex: none;
+  }
+
+  .productos {
+    padding: 65px 4%;
+  }
+
+  .productos h2 {
+    font-size: 30px;
+  }
+
+  .tarjetas {
+    grid-template-columns: 1fr !important;
+    gap: 25px;
+  }
+
+  .tarjeta {
+    min-height: 450px;
+    padding: 25px;
+  }
+
+  .tarjeta img {
+    height: 240px;
+  }
+}
+
+/* =================================
+   FORMULARIOS STREET SHIELD
+================================= */
+
+.productos form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 650px;
+  margin: 25px auto;
+  text-align: left;
+}
+
+.productos form label {
+  color: #ffffff;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.productos form input,
+.productos form select {
+  width: 100%;
+  padding: 14px;
+  background: #171d1b;
+  color: #ffffff;
+  border: 1px solid #35443c;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+}
+
+.productos form input:focus,
+.productos form select:focus {
+  border-color: #36d47b;
+  box-shadow: 0 0 8px rgba(54, 212, 123, 0.25);
+}
+
+.productos form input::placeholder {
+  color: #929b95;
+}
+
+/* =================================
+   BOTONES STREET SHIELD
+================================= */
+
+.boton-comprar {
+  background: linear-gradient(135deg, #168447, #24bd69);
+  color: #ffffff;
+  border: 1px solid #36d47b;
+  border-radius: 10px;
+  padding: 13px 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.boton-comprar:hover {
+  background: #31d879;
+  color: #07130c;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 18px rgba(36, 189, 105, 0.3);
+}
+
+.boton-comprar:disabled {
+  background: #454d48;
+  border-color: #454d48;
+  color: #aeb5b0;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* =================================
+   TARJETAS DE ADMINISTRACIÓN
+================================= */
+
+.productos .tarjeta {
+  background: #111815;
+  border: 1px solid #293c31;
+  border-radius: 16px;
+  color: #ffffff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.productos .tarjeta h3 {
+  color: #36d47b;
+}
+
+.productos .tarjeta p {
+  color: #d1d8d3;
+}
+
+/* =================================
+   BOTONES DE CANTIDAD
+================================= */
+
+.controles-cantidad button {
+  background: #168447;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 15px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.controles-cantidad button:hover {
+  background: #36d47b;
+  color: #07130c;
+}
